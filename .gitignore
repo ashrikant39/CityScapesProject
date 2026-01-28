@@ -1,0 +1,12 @@
+GroundingDINO/
+datasets/
+github.com/
+annotated*/
+job_logs/
+runs/
+notebook.ipynb
+**.png
+**.jpg
+**.log
+**.txt
+*.pt
